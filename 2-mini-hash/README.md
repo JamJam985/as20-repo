@@ -1,0 +1,2 @@
+PWD_LGT = 9
+NO_PASS = 5
