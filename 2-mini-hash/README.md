@@ -1,3 +1,6 @@
+Pwned! Knäckte alla lösenord på under en minut  
+![pwned.png](pwned.png)
+
 Uppgiften går ut på att generera slumpmässiga lösenord och MD5-hasher av de, och att sedan använda sig av hashcat för att knäcka de. 
 
 # my_passwords.txt: 
